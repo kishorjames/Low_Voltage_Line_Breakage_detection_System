@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker>
+  <style>
+    .box{fill:#f8fafc;stroke:#334155;stroke-width:2;rx:14}
+    .head{font: bold 22px Arial;fill:#0f172a}
+    .txt{font: 17px Arial;fill:#334155}
+    .small{font: 14px Arial;fill:#475569}
+    .arrow{stroke:#334155;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    .wireless{stroke:#2563eb;stroke-width:3;stroke-dasharray:9 7;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1200" height="660" fill="#ffffff"/>
+<text x="600" y="42" text-anchor="middle" class="head" font-size="28">LOW-VOLTAGE LINE MONITORING — SYSTEM ARCHITECTURE</text>
+
+<rect x="45" y="115" width="300" height="390" class="box"/>
+<text x="195" y="155" text-anchor="middle" class="head">TRANSMITTER NODE</text>
+<rect x="85" y="190" width="220" height="75" class="box"/>
+<text x="195" y="220" text-anchor="middle" class="txt">Current sensor</text>
+<text x="195" y="245" text-anchor="middle" class="txt">Inclination / IMU</text>
+<rect x="85" y="290" width="220" height="65" class="box"/>
+<text x="195" y="330" text-anchor="middle" class="txt">GPS receiver</text>
+<path d="M195 265 V285 M195 355 V380" class="arrow"/>
+<rect x="85" y="385" width="220" height="85" class="box"/>
+<text x="195" y="420" text-anchor="middle" class="head">ESP32</text>
+<text x="195" y="448" text-anchor="middle" class="txt">Read • Format • Transmit</text>
+
+<rect x="450" y="170" width="300" height="300" class="box"/>
+<text x="600" y="210" text-anchor="middle" class="head">RECEIVER NODE</text>
+<text x="600" y="255" text-anchor="middle" class="txt">LoRa packet reception</text>
+<text x="600" y="295" text-anchor="middle" class="txt">CSV parsing</text>
+<text x="600" y="335" text-anchor="middle" class="txt">Threshold evaluation</text>
+<text x="600" y="375" text-anchor="middle" class="txt">LED + logic output</text>
+<text x="600" y="425" text-anchor="middle" class="small">ESP32 + SX1278</text>
+
+<path d="M345 330 H440" class="wireless"/>
+<text x="392" y="300" text-anchor="middle" class="small">LoRa 433 MHz</text>
+
+<rect x="865" y="105" width="285" height="155" class="box"/>
+<text x="1007" y="145" text-anchor="middle" class="head">RELAY INTERFACE</text>
+<text x="1007" y="185" text-anchor="middle" class="txt">8051 / driver stage</text>
+<text x="1007" y="220" text-anchor="middle" class="small">Rated relay hardware</text>
+<path d="M750 260 H815 V185 H855" class="arrow"/>
+<text x="805" y="245" text-anchor="middle" class="small">GPIO logic</text>
+
+<rect x="865" y="350" width="285" height="155" class="box"/>
+<text x="1007" y="390" text-anchor="middle" class="head">IOT BACKEND</text>
+<text x="1007" y="430" text-anchor="middle" class="txt">Wi-Fi + HTTP POST</text>
+<text x="1007" y="470" text-anchor="middle" class="small">Flask API / data log</text>
+<path d="M750 400 H855" class="arrow"/>
+<text x="800" y="380" text-anchor="middle" class="small">Wi-Fi</text>
+
+<text x="600" y="570" text-anchor="middle" class="small">Prototype architecture diagram — replace with verified as-built wiring and board photographs.</text>
+<text x="600" y="600" text-anchor="middle" class="small">Not a certified electrical protection design.</text>
+</svg>

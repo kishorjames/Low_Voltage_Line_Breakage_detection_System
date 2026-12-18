@@ -1,0 +1,1 @@
+Add actual prototype photographs to this folder. Suggested names are listed in README.md. The included SVG is an explanatory architecture graphic, not a photograph of fabricated hardware.

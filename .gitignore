@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/data/
+
+# Local credentials
+firmware/receiver/secrets.h
+.env
+
+# Build outputs
+build/
+.pio/
+*.elf
+*.bin
+*.hex
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
